@@ -31,7 +31,7 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="GitHub"
             >
-              <FaGithub />
+              <FaGithub aria-hidden="true" />
             </SocialLink>
           </li>
 
@@ -42,15 +42,25 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="LinkedIn"
             >
-              <FaLinkedin />
+              <FaLinkedin aria-hidden="true" />
             </SocialLink>
           </li>
         </Socials>
       </Main>
-
       <Bottom>
-        © 2026 MoviePulse. Built as a portfolio project. Powered by TMDB API.
-        <TMDBIcon />
+        <p>© 2026 MoviePulse. Built as a portfolio project.</p>
+        <p>
+          This product uses the TMDB API but is not endorsed or certified by
+          TMDB.
+        </p>
+        <a
+          href="https://www.themoviedb.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="The Movie Database (TMDB)"
+        >
+          <TMDBIcon aria-hidden="true" />
+        </a>
       </Bottom>
     </FooterWrapper>
   );

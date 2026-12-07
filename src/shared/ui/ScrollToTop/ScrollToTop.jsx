@@ -22,7 +22,7 @@ const ScrollToTop = () => {
         const scrollPosition = window.scrollY; //Где сейчас находимся на странице
         setIsVisible(scrollPosition > SCROLL_THRESHOLD);
       }, 300),
-    []
+    [],
   );
 
   useEffect(() => {
@@ -39,7 +39,7 @@ const ScrollToTop = () => {
         className={isVisible ? 'visible' : ''}
         aria-label="Back to top"
       >
-        <FaArrowUp size={24} />
+        <FaArrowUp size={24} aria-hidden="true" />
       </ScrollToTopBtn>
     </ScrollWrapper>
   );

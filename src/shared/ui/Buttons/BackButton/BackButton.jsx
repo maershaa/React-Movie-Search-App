@@ -32,7 +32,7 @@ const BackButtonComponent = ({ fallback = '/' }) => {
 
   return (
     <BackButton as={Link} to={backLink}>
-      <IoMdArrowBack /> Back
+      <IoMdArrowBack aria-hidden="true" /> Back
     </BackButton>
   );
 };

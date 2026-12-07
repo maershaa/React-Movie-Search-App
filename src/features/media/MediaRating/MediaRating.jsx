@@ -5,7 +5,7 @@ const MediaRating = ({ rating }) => {
   if (!rating) return null;
   return (
     <RatingBadge>
-      <FaStar className="star-icon" />
+      <FaStar className="star-icon" aria-hidden="true" />
       <span>{rating.toFixed(1)}</span>
     </RatingBadge>
   );

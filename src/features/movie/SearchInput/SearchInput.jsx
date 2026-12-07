@@ -5,7 +5,7 @@ import { useState } from 'react';
 const SearchInput = ({ placeholder = '', updateQueryString }) => {
   const [searchValue, setSearchValue] = useState('');
 
-  const handleKeyDown = e => {
+  const handleKeyDown = (e) => {
     if (e.key === 'Enter') {
       onSearchButtonClick(searchValue);
     }
@@ -15,7 +15,7 @@ const SearchInput = ({ placeholder = '', updateQueryString }) => {
     setSearchValue('');
   };
 
-  const onSearchButtonClick = value => {
+  const onSearchButtonClick = (value) => {
     if (!value) return;
     updateQueryString(value);
     clearInput();
@@ -27,13 +27,13 @@ const SearchInput = ({ placeholder = '', updateQueryString }) => {
         type="text"
         className="search-input"
         value={searchValue}
-        onChange={e => setSearchValue(e.target.value)}
+        onChange={(e) => setSearchValue(e.target.value)}
         placeholder={placeholder}
         onKeyDown={handleKeyDown}
       />
 
       <button type="button" onClick={() => onSearchButtonClick(searchValue)}>
-        <GoSearch className="search-icon" />
+        <GoSearch className="search-icon" aria-hidden="true" />
       </button>
     </SearchInputWrapper>
   );

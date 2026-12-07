@@ -1,9 +1,10 @@
 import { FaMoon, FaSun } from 'react-icons/fa';
 import { NavLink } from 'react-router-dom';
 import { HeaderWrapper } from './Header.styled.jsx';
-import { Avatar } from '@/assets/images/index.js';
 import { ThemeContext } from '@/context';
 import { useContext } from 'react';
+import { FaLinkedin } from 'react-icons/fa';
+
 const Header = () => {
   const context = useContext(ThemeContext); //Достаем данные из Context (theme, toggleTheme)
   // ❗ ручная защита от неправильного использования Context. если ты забыл обернуть приложение в <ThemeProvider>, то useContext(ThemeContext) вернёт null
@@ -48,9 +49,9 @@ const Header = () => {
       <div className="header__actions">
         <button onClick={toggleTheme}>
           {theme === 'dark' ? (
-            <FaSun className="light" />
+            <FaSun className="light" aria-hidden="true" />
           ) : (
-            <FaMoon className="dark" />
+            <FaMoon className="dark" aria-hidden="true" />
           )}
         </button>
         <a
@@ -58,11 +59,11 @@ const Header = () => {
           className="user-profile"
           target="_blank" /* Открывать в новой вкладке */
           rel="noopener noreferrer" /* Безопасность при открытии внешних ссылок */
+          aria-label="LinkedIn"
         >
-          <img src={Avatar} alt="Profile" className="user-avatar" />
+          <FaLinkedin className="linkedIn-link" aria-hidden="true" />
         </a>
       </div>
-      <hr />
     </HeaderWrapper>
   );
 };

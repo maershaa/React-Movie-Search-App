@@ -13,7 +13,7 @@ const ErrorMessage = ({ message = 'Please try again later', onRetry }) => {
   return (
     <ErrorContainer>
       <IconWrapper>
-        <FaClapperboard size={32} />
+        <FaClapperboard aria-hidden="true" size={32} />
       </IconWrapper>
       <Title>Something went wrong</Title>
       <MessageText>{message}</MessageText>

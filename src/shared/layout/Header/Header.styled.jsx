@@ -78,14 +78,14 @@ const HeaderWrapper = styled.header`
       color 0.3s ease;
   }
 
-  .header__actions .user-avatar {
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
+  .header__actions .my-link {
+    width: 30px;
+    height: 30px;
+    border-radius: 30%;
     object-fit: cover;
   }
 
-  .header__actions svg:hover {
+  .header__actions button svg:hover {
     filter: drop-shadow(0 0 8px var(--theme-icon-color));
     transform: rotate(45deg);
   }

@@ -5,13 +5,13 @@ const ModalCloseButton = ({ closeModal }) => {
   return (
     <CloseBtn
       className="modal__close"
-      onClick={e => {
+      onClick={(e) => {
         e.stopPropagation(); // Останавливаем всплытие события через stopPropagation(), чтобы клик по кнопке закрытия не передался родительскому элементу у которого может быть обработчик открытия модального окна.
         closeModal();
       }}
       aria-label="Close"
     >
-      <IoClose size={32} />
+      <IoClose size={32} aria-hidden="true" />
     </CloseBtn>
   );
 };

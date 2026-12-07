@@ -7,7 +7,7 @@ const RatingStars = ({ rating }) => {
   return (
     <RatingStarsWrapper>
       {[...Array(stars)].map((__, index) => (
-        <FaStar key={index} className="star-icon" />
+        <FaStar key={index} className="star-icon" aria-hidden="true" />
       ))}
     </RatingStarsWrapper>
   );

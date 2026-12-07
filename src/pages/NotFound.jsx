@@ -4,29 +4,39 @@ import { HiOutlineExclamationCircle } from 'react-icons/hi';
 const NotFound = () => {
   return (
     <div
-      className="not-found"
       style={{
         minHeight: '100vh',
         display: 'flex',
         justifyContent: 'center',
         alignItems: 'center',
         padding: '20px',
+        gap: '400px',
       }}
     >
-      <div className="not-found__content">
-        <HiOutlineExclamationCircle className="not-found__icon" />
+      <div
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: '40px',
+        }}
+      >
+        <HiOutlineExclamationCircle
+          aria-hidden="true"
+          style={{
+            width: '44px',
+            height: '44px',
+          }}
+        />
 
-        <h1 className="not-found__title">404</h1>
-        <h2 className="not-found__subtitle">Страница не найдена</h2>
+        <h1>404</h1>
+        <h2>Page Not Found</h2>
 
-        <p className="not-found__text">
-          Извините, но запрашиваемая вами страница не существует или была
-          перемещена.
+        <p>
+          Sorry, the page you are looking for doesn’t exist or has been moved.
         </p>
 
-        <Link to="/" className="not-found__button">
-          Вернуться на главную
-        </Link>
+        <Link to="/">Back to Home</Link>
       </div>
     </div>
   );

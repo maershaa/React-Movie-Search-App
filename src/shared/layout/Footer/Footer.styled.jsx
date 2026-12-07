@@ -79,19 +79,37 @@ const Bottom = styled.div`
   border-top: 1px solid var(--border-color);
 
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
   gap: 0.5rem;
 
   font-size: 1rem;
   color: var(--text-secondary);
-  flex-wrap: wrap;
   text-align: center;
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    transition:
+      opacity 0.2s ease,
+      transform 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      opacity: 0.8;
+      transform: translateY(-1px);
+    }
+  }
 `;
 
 const TMDBIcon = styled(SiThemoviedatabase)`
   font-size: 1.6rem;
   color: #01b4e4;
+  flex-shrink: 0;
 `;
 
 export {
