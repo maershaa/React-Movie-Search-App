@@ -38,7 +38,7 @@ function App() {
           <Route path="reviews" element={<ReviewList />} />
         </Route>
 
-        <Route Route path="actor/:id" element={<ActorDetailsPage />} />
+        <Route path="actor/:id" element={<ActorDetailsPage />} />
       </Route>
 
       {/* 404 NotFound находится вне SharedLayout. Это грамотно, если ты хочешь, чтобы на странице 404 не было стандартной шапки и футера (чистый экран ошибки).*/}

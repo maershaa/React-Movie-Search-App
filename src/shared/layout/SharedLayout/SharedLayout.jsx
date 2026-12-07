@@ -8,7 +8,7 @@ const SharedLayout = () => {
     <>
       <Header />
 
-      <main className="main-content">
+      <main>
         <Suspense fallback={<Loader />}>
           <Outlet />
         </Suspense>

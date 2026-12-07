@@ -144,3 +144,12 @@ npm run dev
 ## 📄 License
 
 Built for learning and portfolio purposes.
+
+## ⚠️ Known limitations
+
+TMDB can be slow or unreachable with some ISPs and in some regions. If data
+doesn't load, try again or use a different network / DNS / VPN.
+
+---
+
+_This product uses the TMDB API but is not endorsed or certified by TMDB._
